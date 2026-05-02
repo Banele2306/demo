@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+  <title>Banełe Dè Smáłł J̌ŕ | I Code Websites So You Don't Have To</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1 class="glitch" data-text="Hi, I CODE websites">Hi, I CODE websites</h1>
+    <p><b>And yes, I can ,I Got you</p></b>
+    <small>WEBSITE THAT WORK, NO EXCUSES</small>
+  </header>
+
+  <section class="about">
+    <h2>What I do</h2>
+    <p>I turn your<i><b> "I need a website"</b> </i>panic into<i><b> "wow that's live already"</b></i>.
+    
+<b><i> 
+     <li>Landing pages,</li>
+     
+      <li>portfolios,</li>
+      
+      <li> small business sites. </li>
+     
+   </b></i>  
+     
+ <p> <b><u> NOTE :</u></b> No WordPress templates.</p>
+  </section>
+
+<section class="contact">
+  <h2>Hire me before I raise my rates</h2>
+  
+  <form id="whatsappForm">
+    <input type="text" id="name" placeholder="Your name" required>
+    <input type="email" id="email" placeholder="Your email" required>
+    <input type="text" id="project" placeholder="What do you need built?" required>
+    <button type="submit" class="submit-btn">Send to WhatsApp</button>
+  </form>
+  
+  <p class="note">Email me: dhlaminibanele23@gmail.com</p>
+</section>
+
+<script>
+document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  
+  // 1. Replace with your WhatsApp number in international format
+  // SA example: 27663466543 for +27 66 346 6543. No + or spaces
+  const phoneNumber = '27663466543';
+  
+  // 2. Grab form data
+  const name = document.getElementById('name').value;
+  const email = document.getElementById('email').value;
+  const project = document.getElementById('project').value;
+  
+  // 3. Build WhatsApp message
+  const message = `Hey Banełe! New website inquiry:%0A%0A*Name:* ${name}%0A*Email:* ${email}%0A*Project:* ${project}%0A%0ASent from your portfolio site`;
+  
+  // 4. Open WhatsApp
+  const whatsappURL = `https://wa.me/${phoneNumber}?text=${message}`;
+  window.open(whatsappURL, '_blank');
+});
+</script>
+  <footer>
+    <p>© 2026 Bànełe Ðè Smałł Jŕ. Built with caffeine and spite for Internet Explorer.</p>
+  </footer>
+</body>
+</html>
